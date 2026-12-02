@@ -38,8 +38,8 @@ export default function Dashboard({ name, email }: Props) {
                         <p className="text-sm text-white/60">Resumo da conta</p>
                         <h2 className="mt-3 text-2xl font-semibold">Tudo pronto</h2>
                         <p className="mt-3 max-w-md leading-7 text-white/65">
-                            Sua sessão está ativa e seus dados estão protegidos. Use esta área como ponto de partida para
-                            construir os próximos recursos.
+                            Sua sessão está ativa e seus dados estão protegidos. Use esta área como ponto de partida
+                            para construir os próximos recursos.
                         </p>
                     </div>
 

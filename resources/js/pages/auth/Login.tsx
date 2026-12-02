@@ -9,7 +9,9 @@ export default function Login() {
                 </Link>
 
                 <section className="rounded-3xl border border-black/8 bg-white p-7 shadow-[0_20px_60px_rgba(40,35,25,0.08)] sm:p-9">
-                    <p className="mb-3 text-xs font-bold uppercase tracking-[0.22em] text-[#b34e35]">Bem-vindo de volta</p>
+                    <p className="mb-3 text-xs font-bold uppercase tracking-[0.22em] text-[#b34e35]">
+                        Bem-vindo de volta
+                    </p>
                     <h1 className="text-3xl font-semibold tracking-tight">Entrar na sua conta</h1>
 
                     <Form action="/login" method="post" className="mt-8 space-y-5">
@@ -23,7 +25,9 @@ export default function Login() {
                                         autoComplete="email"
                                         className="w-full rounded-xl border border-black/15 bg-[#fbfaf7] px-4 py-3 outline-none transition focus:border-[#b34e35] focus:ring-4 focus:ring-[#b34e35]/10"
                                     />
-                                    {errors.email && <span className="mt-2 block text-sm text-red-700">{errors.email}</span>}
+                                    {errors.email && (
+                                        <span className="mt-2 block text-sm text-red-700">{errors.email}</span>
+                                    )}
                                 </label>
 
                                 <label className="block">
@@ -40,7 +44,12 @@ export default function Login() {
                                 </label>
 
                                 <label className="flex items-center gap-3 text-sm text-[#5c5c57]">
-                                    <input name="remember" type="checkbox" value="true" className="size-4 accent-[#b34e35]" />
+                                    <input
+                                        name="remember"
+                                        type="checkbox"
+                                        value="true"
+                                        className="size-4 accent-[#b34e35]"
+                                    />
                                     Manter sessão ativa
                                 </label>
 

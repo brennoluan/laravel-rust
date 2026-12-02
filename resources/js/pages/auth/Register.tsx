@@ -23,7 +23,9 @@ export default function Register() {
                                         autoComplete="name"
                                         className="w-full rounded-xl border border-black/15 bg-[#fbfaf7] px-4 py-3 outline-none transition focus:border-[#b34e35] focus:ring-4 focus:ring-[#b34e35]/10"
                                     />
-                                    {errors.name && <span className="mt-2 block text-sm text-red-700">{errors.name}</span>}
+                                    {errors.name && (
+                                        <span className="mt-2 block text-sm text-red-700">{errors.name}</span>
+                                    )}
                                 </label>
 
                                 <label className="block">
@@ -34,7 +36,9 @@ export default function Register() {
                                         autoComplete="email"
                                         className="w-full rounded-xl border border-black/15 bg-[#fbfaf7] px-4 py-3 outline-none transition focus:border-[#b34e35] focus:ring-4 focus:ring-[#b34e35]/10"
                                     />
-                                    {errors.email && <span className="mt-2 block text-sm text-red-700">{errors.email}</span>}
+                                    {errors.email && (
+                                        <span className="mt-2 block text-sm text-red-700">{errors.email}</span>
+                                    )}
                                 </label>
 
                                 <label className="block">

@@ -21,9 +21,7 @@ export default function Welcome({ laravelVersion }: Props) {
 
             <section className="relative z-10 mx-auto grid min-h-[calc(100vh-98px)] max-w-6xl items-center px-5 pb-16">
                 <div className="max-w-3xl">
-                    <p className="mb-5 text-sm font-bold uppercase tracking-[0.24em] text-[#d7aa65]">
-                        Conta pessoal
-                    </p>
+                    <p className="mb-5 text-sm font-bold uppercase tracking-[0.24em] text-[#d7aa65]">Conta pessoal</p>
                     <h1 className="text-5xl font-semibold leading-[0.95] tracking-tight sm:text-7xl">
                         Entre, organize e avance.
                     </h1>
