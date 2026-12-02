@@ -1,34 +1,83 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# Laravel for Rust
 
-## About Laravel
+Aplicação full-stack desenvolvida com Laravel for Rust, Inertia, React, TypeScript e Tailwind CSS.
 
-Laravel for Rust is a full-stack web framework built for ambitious applications. We believe building software should be a productive, rewarding experience from day one. Laravel gives you everything you need out of the box by handling the foundational pieces of modern web development, such as:
+## Tecnologias
 
-- [Simple, fast routing engine](https://laravel.com/rust/docs/routing).
-- Modern frontends in React or Vue with [Inertia](https://laravel.com/rust/docs/inertia).
-- Expressive [request validation](https://laravel.com/rust/docs/validation).
-- Multiple back-ends for [session](https://laravel.com/rust/docs/session) and [cache](https://laravel.com/rust/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/rust/docs/models).
-- Database agnostic [schema migrations](https://laravel.com/rust/docs/migrations).
-- [Robust background job processing](https://laravel.com/rust/docs/queues).
-- [Concurrent task management](https://laravel.com/rust/docs/tasks).
-- [Durable, fault-tolerant workflows](https://laravel.com/rust/docs/workflows).
-- [Real-time event broadcasting](https://laravel.com/rust/docs/broadcasting).
+- Rust
+- Laravel for Rust
+- Inertia
+- React
+- TypeScript
+- Tailwind CSS
+- PostgreSQL
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+## Pré-requisitos
 
-## Learning Laravel
+- Rust 1.99 ou superior
+- Node.js 22.18 ou superior
+- npm
+- PostgreSQL
 
-Laravel for Rust has extensive and thorough [documentation](https://laravel.com/rust/docs), making it a breeze to get started with the framework. If you're new to Laravel for Rust, start with the [installation guide](https://laravel.com/rust/docs/installation).
+## Instalação
 
-## Code of Conduct
+1. Copie o arquivo de exemplo das variáveis de ambiente:
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+   ```bash
+   cp .env.example .env
+   ```
 
-## Security Vulnerabilities
+2. Configure a conexão com o banco de dados no arquivo `.env`.
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+3. Instale as dependências do frontend:
 
-## License
+   ```bash
+   npm install
+   ```
 
-Laravel for Rust is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+4. Execute as migrations:
+
+   ```bash
+   laravel migrate
+   ```
+
+   Caso o CLI não esteja instalado:
+
+   ```bash
+   cargo run -- migrate
+   ```
+
+## Executando o projeto
+
+Para iniciar o servidor, a fila e o frontend em modo de desenvolvimento:
+
+```bash
+npm run dev
+```
+
+Comandos individuais:
+
+```bash
+npm run dev:server
+npm run dev:queue
+npm run dev:vite
+```
+
+## Comandos úteis
+
+```bash
+cargo test
+cargo fmt
+cargo clippy --all-targets
+npm run types:check
+npm run check
+npm run build
+```
+
+## Estudo na Alura
+
+Projeto criado com base nos estudos do curso [Rust: aprenda sobre tipos](https://cursos.alura.com.br/course/rust-aprenda-sobre-tipos) da Alura.
+
+## Licença
+
+Este projeto utiliza a licença MIT.
